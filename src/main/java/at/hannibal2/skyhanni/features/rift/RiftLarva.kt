@@ -14,7 +14,7 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent
 
 class RiftLarva {
     private val config get() = SkyHanniMod.feature.rift.larvas
-    private var hasLarvaHookInHand = false
+    private var hasHookInHand = false
     val larvaSkullTexture =
         "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTgzYjMwZTlkMTM1YjA1MTkwZWVhMmMzYWM2MWUyYWI1NWEyZDgxZTFhNThkYmIyNjk4M2ExNDA4MjY2NCJ9fX0="
 
@@ -23,7 +23,7 @@ class RiftLarva {
         if (!isEnabled()) return
 
         checkHand()
-        if (!hasLarvaHookInHand) return
+        if (!hasHookInHand) return
 
         if (event.isMod(20)) {
             findLarvas()
@@ -31,7 +31,7 @@ class RiftLarva {
     }
 
     private fun checkHand() {
-        hasLarvaHookInHand = InventoryUtils.getItemInHand()?.getInternalName() == "LARVA_HOOK"
+        hasHookInHand = InventoryUtils.getItemInHand()?.getInternalName() == "LARVA_HOOK"
     }
 
     private fun findLarvas() {
@@ -42,7 +42,7 @@ class RiftLarva {
                 RenderLivingEntityHelper.setEntityColor(
                     stand,
                     config.highlightColor.toChromaColor().withAlpha(1)
-                ) { isEnabled() && hasLarvaHookInHand }
+                ) { isEnabled() && hasHookInHand }
             }
         }
     }
