@@ -14,7 +14,6 @@ at.hannibal2.skyhanni.tweaker.SkyHanniTweaker.java
 at.hannibal2.skyhanni.tweaker.ModLoadingTweaker.java
 at.hannibal2.skyhanni.tweaker.TweakerUtils.java
 
-at.hannibal2.skyhanni.mixins.hooks.BlockRendererDispatcherHook.kt
 at.hannibal2.skyhanni.mixins.transformers.AccessorChatComponentText.java
 at.hannibal2.skyhanni.mixins.transformers.AccessorFontRenderer.java
 at.hannibal2.skyhanni.mixins.transformers.AccessorGuiEditSign.java
@@ -45,7 +44,6 @@ at.hannibal2.skyhanni.mixins.transformers.neu.MixinEquipmentOverlay.java
 at.hannibal2.skyhanni.mixins.transformers.neu.MixinFairySouls.java
 at.hannibal2.skyhanni.mixins.transformers.neu.MixinNEUOverlay.java
 at.hannibal2.skyhanni.mixins.transformers.neu.MixinStorageOverlay.java
-at.hannibal2.skyhanni.mixins.transformers.renderer.MixinBlockRendererDispatcher.java
 at.hannibal2.skyhanni.mixins.transformers.renderer.MixinContributorRendererEntityLiving.java
 
 # these files do not work yet but should be made to work in the future
